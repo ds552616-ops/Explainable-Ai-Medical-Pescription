@@ -76,3 +76,4 @@ Graph-regularized L2X fidelity MSE: 1.2278
 
 ## 9. Conclusion
 This project explores explainable treatment outcome prediction using IHDP. It combines a two-head neural network, an L2X-style feature selector, graph regularization, SHAP and Integrated Gradients. The experiments demonstrate a workflow for explaining model predictions and identify areas for further improvement.
+## project presentation video:Downloaded link(https://github.com/ds552616-ops/Explainable-Ai-Medical-Pescription/releases/download/v1.0.0/Suparna_Debnath_Internship_presentation.mp4)
